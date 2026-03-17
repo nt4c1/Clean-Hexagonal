@@ -45,6 +45,11 @@ dependencies {
     testImplementation("io.micronaut.test:micronaut-test-junit5")
     testImplementation("org.junit.jupiter:junit-jupiter-api")
     testRuntimeOnly("org.junit.platform:junit-platform-launcher")
+    testRuntimeOnly("org.junit.jupiter:junit-jupiter-engine")
+    testImplementation("org.junit.jupiter:junit-jupiter-engine")
+    testAnnotationProcessor"io.micronaut:micronaut-inject-java"
+    testImplementation("org.mockito:mockito-core")
+    testImplementation "org.mockito:mockito-inline:5.2.0"
 }
 
 
@@ -74,6 +79,9 @@ protobuf {
     }
 }
 
+test{
+    useJUnitPlatform()
+}
 
 graalvmNative.toolchainDetection = false
 
