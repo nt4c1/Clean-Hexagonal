@@ -1,4 +1,4 @@
-package com.hexagonal.all.functionaltest;
+package com.hexagonal.all.mockito.functionaltest;
 
 import com.hexagonal.all.application.usecase.ProductService;
 import com.hexagonal.all.domain.entity.Product;

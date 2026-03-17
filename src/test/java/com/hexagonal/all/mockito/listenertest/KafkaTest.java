@@ -1,4 +1,4 @@
-package com.hexagonal.all.listenertest;
+package com.hexagonal.all.mockito.listenertest;
 
 import com.hexagonal.all.domain.entity.Product;
 import com.hexagonal.all.domain.ports.ProductEventPort;
